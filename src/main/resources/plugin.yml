@@ -1,0 +1,17 @@
+name: AChat
+version: '1.0.0'
+main: ru.bagalast.aChat.AChat
+depend:
+  - LuckPerms
+  - PlaceholderAPI
+commands:
+  prefix:
+  spy:
+  msg:
+    aliases:
+      - m
+      - tell
+      - w
+  reply:
+    aliases:
+      - r

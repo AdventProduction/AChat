@@ -1,0 +1,25 @@
+cooldown: "&cПодождите немного перед следующей отправкой"
+no-permission: "&cНету прав"
+help-prefix:
+  - "&6Использование префиксов:"
+  - "/prefix set {prefix}"
+  - "/prefix reset"
+help-spy:
+  - "Использование слежки:"
+  - "/spy on"
+  - "/spy off"
+help-private:
+  - "Использования личных сообщений"
+  - "/msg {nickname} {message}"
+help-reply:
+  - "Использования личных сообщений"
+  - "/r {message}"
+swear-prefix-error: "Нельзя установить такой префикс"
+prefix-max-symbols-error: "Слишком длинный префикс"
+prefix-set: "Вы установили префикс {prefix}"
+prefix-reset: "Вы сбросили свой префикс"
+spy-on: "Режим слежки включен"
+spy-off: "Режим слежки отключен"
+player-not-find: "Игрок не найден"
+message-error: "Нельзя себе отправить сообщение"
+no-player-reply: "Вам никто не писал"

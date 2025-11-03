@@ -1,0 +1,28 @@
+chat:
+  swear: "***"
+  global:
+    activation: "!"
+    format: "&2&lG &7| %luckperms_prefix% &f{player} &7-> &2{message}"
+    cooldown: 3
+    block-swear-words: true
+
+  local:
+    format: "&e&lL &7| %luckperms_prefix% &f{player} &7-> &e{message}"
+    range: 100
+    cooldown: 1
+    block-swear-words: true
+
+  private:
+    formats:
+      sender: "&7[&aВы &7-> &a{player}&7] &f&l{message}"
+      receiver: "&7[&a{player} &7-> &aВы] &f&l{message}"
+
+  spy:
+    formats:
+      local: "&7[&6SPY&7] &a{player} &f{message}"
+      private: "&7[&6SPY&7] &7[&6ЛС&7] &a{sender} &7-> &a{player} &f{message}"
+
+
+prefix:
+  max-symbols: 16
+  swear-symbols: "卐.!,@$#?"
